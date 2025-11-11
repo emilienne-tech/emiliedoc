@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles_form.css">
+    <script src="https://kit.fontawesome.com/9092873d2f.js" crossorigin="anonymous"></script>
+    <title>Login/Sign UP form</title>
+</head>
+<body>
+    <div class="container">
+
+        <!--login form-->
+        <div class="form-box login">
+            <form action="" method="POST">
+                <h1>Login</h1>
+                <div class="input-box">
+                    <input type="email" name="email" id="emailLogin" placeholder="E-mail" required>
+                    <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div class="input-box">
+                    <input type="password" name="password" id="passwordLogin" placeholder="password" required>
+                    <i class="fa-solid fa-lock"></i>
+                </div>
+                <div class="forgot-link">
+                    <a href="#">Forgot Password?</a>
+                </div>
+                <a href="index_dashboard.html"><button type="button" class="btn">Login</button></a>
+                <p>or login with social platforms</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-google"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-github"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </form>
+        </div>
+        
+        <!--register form-->
+        <div class="form-box register">
+            <form action="" method="POST">
+                <h1>Registration</h1>
+                <div class="input-box">
+                    <input type="text" name="username" id="username" placeholder="Username" required>
+                    <i class="fa-solid fa-user"></i>
+                </div>
+                <div class="input-box">
+                    <input type="email" name="email" id="email" placeholder="E-mail" required>
+                    <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div class="input-box">
+                    <input type="tel" name="tel" id="tel" placeholder="Tel" required>
+                    <i class="fa-solid fa-phone"></i>
+                </div>
+                <div class="input-box">
+                    <input type="password" name="password" id="password" placeholder="password" required>
+                    <i class="fa-solid fa-lock"></i>
+                </div>
+                <button type="button" class="btn" onclick="alert('reussie')">Register</button>
+                <p>or register with social platforms</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-google"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-github"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </form>
+        </div>
+        
+        <!--toggle box -->
+        <div class="toggle-box">
+
+            <!--toggle box left-->
+        <div class="toggle-panel toggle-left">
+            <h1>Hello, Welcome!</h1>
+            <p>Don't have an Account?</p>
+            <button class="btn register-btn">Register</button>
+        </div>
+
+         <!--toggle box right-->
+        <div class="toggle-panel toggle-right">
+            <h1>Welcome Back!</h1>
+            <p>Already have an Account?</p>
+            <button class="btn login-btn">Login</button>
+        </div>
+
+        </div>
+         
+    </div>
+    <script>
+document.addEventListener("DOMContentLoaded", function () {
+  const registerBtn = document.querySelector('.register .btn');
+
+  registerBtn.addEventListener("click", function () {
+    const email = document.getElementById("email").value;
+    const tel = document.getElementById("tel").value;
+
+    if (email && tel) {
+      localStorage.setItem("userEmail", email);
+      localStorage.setItem("userTel", tel);
+      alert("Inscription réussie !");
+    } else {
+      alert("Veuillez remplir l'email et le téléphone.");
+    }
+  });
+});
+</script>
+    
+</body>
+<script src="script_form.js"></script>
+</html>

@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Votre Panier</title>
+<link rel="stylesheet" href="styles_cart.css">
+</head>
+<body>
+     <header>
+        <img src="" alt="" class="logo">
+        <div class="navbar">
+                <ul>
+                    <li><a href="index_dashboard.html">< Back</a></li>
+                    <li><h2>Name_Site</h2></li>
+                    <li><a href="index_cart.html">Panier </a></li>
+                </ul>
+        </div>
+    </header>
+  <h1>Votre panier</h1>
+  <div id="cart-container"></div>
+  <h2 id="cart-total">Total : 0 €</h2>
+ <button id="send-cart" style="margin-top: 30px; padding: 10px 20px; font-size: 16px;">
+  Envoyer le panier
+</button>
+<div class="ligne-container">
+    <div class="texte">D'autre Articles</div>
+    <div class="point-creux"></div>
+    <div class="ligne"></div>
+  </div>
+ <div class="grid-exemple">
+       <div class="grid-exemple-item" data-name="Nom de l'article" data-image="image-produit.jpg" data-price="19.99">
+       <img src="image/casque (1).png" alt="Nom du produit" class="product-image">
+  <div class="product-info">
+    <h3 class="product-name">Nom de l'article</h3>
+    <div class="product-rating">
+      ★★★★☆ <!-- ou utilise des icônes SVG pour plus de style --><button type="submit" class="buy-btn">Buy</button>
+    </div>
+    
+  </div>
+</div>
+    <div class="grid-exemple-item" data-name="Nom de l'article" data-image="image-produit.jpg" data-price="19.99">
+       <img src="image/casque (2).png" alt="Nom du produit" class="product-image">
+  <div class="product-info">
+    <h3 class="product-name">Nom de l'article</h3>
+    <div class="product-rating">
+      ★★★★☆ <!-- ou utilise des icônes SVG pour plus de style --><button type="submit" class="buy-btn">Buy</button>
+    </div>
+    
+  </div>
+</div>
+    <div class="grid-exemple-item" data-name="Nom de l'article" data-image="image-produit.jpg" data-price="19.99">
+       <img src="image/casque (3).png" alt="Nom du produit" class="product-image">
+  <div class="product-info">
+    <h3 class="product-name">Nom de l'article</h3>
+    <div class="product-rating">
+      ★★★★☆ <!-- ou utilise des icônes SVG pour plus de style --><button type="submit" class="buy-btn">Buy</button>
+    </div>
+    
+  </div>
+</div>
+   <div class="grid-exemple-item" data-name="Nom de l'article" data-image="image-produit.jpg" data-price="19.99">
+       <img src="image/casque (4).png" alt="Nom du produit" class="product-image">
+  <div class="product-info">
+    <h3 class="product-name">Nom de l'article</h3>
+    <div class="product-rating">
+      ★★★★☆ <!-- ou utilise des icônes SVG pour plus de style --><button type="submit" class="buy-btn">Buy</button>
+    </div>
+    
+  </div>
+</div>
+<div class="grid-exemple-item" data-name="Nom de l'article" data-image="image-produit.jpg" data-price="19.99">
+       <img src="image/drone (1).png" alt="Nom du produit" class="product-image">
+  <div class="product-info">
+    <h3 class="product-name">Nom de l'article</h3>
+    <div class="product-rating">
+      ★★★★☆ <!-- ou utilise des icônes SVG pour plus de style --><button type="submit" class="buy-btn">Buy</button>
+    </div>
+    
+  </div>
+</div>
+    <div class="grid-exemple-item" data-name="Nom de l'article" data-image="image-produit.jpg" data-price="19.99">
+       <img src="image/drone (2).png" alt="Nom du produit" class="product-image">
+  <div class="product-info">
+    <h3 class="product-name">Nom de l'article</h3>
+    <div class="product-rating">
+      ★★★★☆ <!-- ou utilise des icônes SVG pour plus de style --><button type="submit" class="buy-btn">Buy</button>
+    </div>
+    
+  </div>
+</div>
+    <div class="grid-exemple-item" data-name="Nom de l'article" data-image="image-produit.jpg" data-price="19.99">
+       <img src="image/drone (3).png" alt="Nom du produit" class="product-image">
+  <div class="product-info">
+    <h3 class="product-name">Nom de l'article</h3>
+    <div class="product-rating">
+      ★★★★☆ <!-- ou utilise des icônes SVG pour plus de style --><button type="submit" class="buy-btn">Buy</button>
+    </div>
+    
+  </div>
+</div>
+   <div class="grid-exemple-item" data-name="Nom de l'article" data-image="image-produit.jpg" data-price="19.99">
+       <img src="image/drone (4).png" alt="Nom du produit" class="product-image">
+  <div class="product-info">
+    <h3 class="product-name">Nom de l'article</h3>
+    <div class="product-rating">
+      ★★★★☆ <!-- ou utilise des icônes SVG pour plus de style --><button type="submit" class="buy-btn">Buy</button>
+    </div>
+    
+  </div>
+</div>
+<div class="grid-exemple-item" data-name="Nom de l'article" data-image="image-produit.jpg" data-price="19.99">
+       <img src="image/phones (1).png " alt="Nom du produit" class="product-image">
+  <div class="product-info">
+    <h3 class="product-name">Nom de l'article</h3>
+    <div class="product-rating">
+      ★★★★☆ <!-- ou utilise des icônes SVG pour plus de style --><button type="submit" class="buy-btn">Buy</button>
+    </div>
+    
+  </div>
+</div>
+    <div class="grid-exemple-item" data-name="Nom de l'article" data-image="image-produit.jpg" data-price="19.99">
+       <img src="image/phones (2).png" alt="Nom du produit" class="product-image">
+  <div class="product-info">
+    <h3 class="product-name">Nom de l'article</h3>
+    <div class="product-rating">
+      ★★★★☆ <!-- ou utilise des icônes SVG pour plus de style --><button type="submit" class="buy-btn">Buy</button>
+    </div>
+    
+  </div>
+</div>
+    <div class="grid-exemple-item" data-name="Nom de l'article" data-image="image-produit.jpg" data-price="19.99">
+       <img src="image/phones (3).png " alt="Nom du produit" class="product-image">
+  <div class="product-info">
+    <h3 class="product-name">Nom de l'article</h3>
+    <div class="product-rating">
+      ★★★★☆ <!-- ou utilise des icônes SVG pour plus de style --><button type="submit" class="buy-btn">Buy</button>
+    </div>
+    
+  </div>
+</div>
+   <div class="grid-exemple-item" data-name="Nom de l'article" data-image="image-produit.jpg" data-price="19.99">
+       <img src="image/phones (4).png" alt="Nom du produit" class="product-image">
+  <div class="product-info">
+    <h3 class="product-name">Nom de l'article</h3>
+    <div class="product-rating">
+      ★★★★☆ <!-- ou utilise des icônes SVG pour plus de style --><button type="submit" class="buy-btn">Buy</button>
+    </div>
+    
+  </div>
+</div>
+    
+  </div>
+
+ <footer>
+    <div id="contact">
+      <h3>Contact Us</h3>
+      <div class="localisation">🌐 chrfsdhdjddhdhgdgd</div>
+      <div class="tel">📞 xxx-xxx-xxx-xxx</div>
+      <div class="email">✉️ hgzdgzgr@gamil.com</div>
+    </div>
+
+    <div class="links">
+      <h3>Links</h3>
+     <a href="index.html">Home</a> 
+     <a href="index_produit.html">Produit</a> 
+     <a href="#">Command</a> 
+     <a href="#">Livraison</a> 
+     <a href="#">Payement</a> 
+     <a href="index_panier.html">Panier</a> 
+    </div>
+
+    <div class="social">
+      <h3>Follow Us</h3>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=massb7022@gmail.com" style="--color: #f6f0f0" class="contact">
+         <i class="fa-solid fa-envelope"></i>
+        </a>
+        <a href="https://wa.me/688070845" style= "--color: #25D366" class="contact">
+          <i class="fa-brands fa-whatsapp"></i>
+        </a>
+        <a href="#" style="--color:#4267B2" class="contact">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+        <a href="#" style="--color: #FF0050" class="contact">
+          <i class="fa-brands fa-tiktok"></i>
+        </a>
+        <a href="#" style="--color: #E1306C" class="contact">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+    </div>
+
+    <div class="anythings">
+      <h3>Comment</h3>
+      <textarea name="" id="" placeholder="       .....write here...."></textarea>
+    </div>   
+  </footer>
+  <div class="copyright">@copyright by B£N_MA$$</div>
+  <div id="confirmation-message" style="display:none; position:fixed; top:20px; right:20px; background:#4CAF50; color:white; padding:10px; border-radius:5px; z-index:1000;">
+  Produit ajouté au panier !
+</div>
+
+
+<script>
+document.getElementById("send-cart").addEventListener("click", function () {
+  const email = localStorage.getItem("userEmail");
+  const tel = localStorage.getItem("userTel");
+  const cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+  if (!email && !tel) {
+    alert("Aucune information de contact trouvée.");
+    return;
+  }
+
+  if (cart.length === 0) {
+    alert("Le panier est vide.");
+    return;
+  }
+
+  // Format du message
+  let message = "🛒 Votre panier contient :\n\n";
+  cart.forEach((item, index) => {
+    message += `• ${item.name} - ${item.price} €\n`;
+  });
+
+  let total = cart.reduce((sum, item) => sum + parseFloat(item.price), 0);
+  message += `\n💰 Total : ${total.toFixed(2)} €`;
+
+  // Envoi par email (ouvre le client mail)
+  if (email) {
+    const mailtoLink = `mailto:${email}?subject=Votre panier&body=${encodeURIComponent(message)}`;
+    window.open(mailtoLink, "_blank");
+  }
+
+  // Envoi par WhatsApp (si numéro valide)
+  if (tel) {
+    const whatsappLink = `https://wa.me/${tel.replace(/\D/g, '')}?text=${encodeURIComponent(message)}`;
+    window.open(whatsappLink, "_blank");
+  }
+});
+</script>
+
+  <script>
+    const cartContainer = document.getElementById("cart-container");
+    const cartTotal = document.getElementById("cart-total");
+    const cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    let total = 0;
+
+    if (cart.length === 0) {
+      cartContainer.innerHTML = '<p id="empty-message">Votre panier est vide.</p>';
+      cartTotal.style.display = "none";
+    } else {
+      cart.forEach(item => {
+        const itemDiv = document.createElement("div");
+        itemDiv.className = "cart-item";
+        itemDiv.innerHTML = `
+          <img src="${item.image}" alt="${item.name}">
+          <div>
+            <h3>${item.name}</h3>
+            <p>Prix : ${parseFloat(item.price).toFixed(2)} €</p>
+          </div>
+        `;
+        cartContainer.appendChild(itemDiv);
+        total += parseFloat(item.price);
+      });
+
+      cartTotal.textContent = `Total : ${total.toFixed(2)} €`;
+    }
+  </script>
+  <script>
+document.addEventListener("DOMContentLoaded", function () {
+  const confirmation = document.getElementById("confirmation-message");
+
+  // Fonction d'ajout au panier
+  function addToCart(productElement) {
+    const product = {
+      name: productElement.dataset.name,
+      image: productElement.dataset.image,
+      price: productElement.dataset.price
+    };
+
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    cart.push(product);
+    localStorage.setItem("cart", JSON.stringify(cart));
+
+    // Affiche le message pendant 2 secondes
+    confirmation.style.display = "block";
+    setTimeout(() => {
+      confirmation.style.display = "none";
+    }, 2000);
+  }
+
+  // Clic sur toute la carte
+  const cards = document.querySelectorAll(".grid-exemple-item");
+  cards.forEach(card => {
+    card.addEventListener("click", function (e) {
+      // Empêche le double déclenchement si on clique sur le bouton
+      if (!e.target.classList.contains("buy-btn")) {
+        addToCart(card);
+      }
+    });
+  });
+
+  // Clic sur le bouton "Buy"
+  const buyButtons = document.querySelectorAll(".buy-btn");
+  buyButtons.forEach(button => {
+    button.addEventListener("click", function (e) {
+      e.stopPropagation(); // Empêche le clic de remonter à la carte
+      const card = button.closest(".grid-exemple-item");
+      addToCart(card);
+    });
+  });
+});
+</script>
+</body>
+</html>
